@@ -11,7 +11,7 @@ Controle o ar-condicionado **Gree** ou **LG** pela barra de menus do Mac.
 
 ## Instalar
 
-1. Baixe `Ar-no-Mac.zip` em **Releases** e abra o arquivo.
+1. Baixe `Ar-no-Mac.zip` em [Releases](https://github.com/andreyknabbenn/ar-no-mac/releases/latest) e abra o arquivo.
 2. Arraste **Ar no Mac** para a pasta Aplicativos e abra.
 3. Na primeira vez, o macOS bloqueia o app, porque ele não tem a assinatura paga da Apple. Se você confia nele, vá em **Ajustes do Sistema > Privacidade e Segurança**, role até o fim e clique em **Abrir Mesmo Assim**.
 
@@ -36,6 +36,7 @@ O código funciona como uma senha: não mande para ninguém. Ele fica nas Chaves
 - O suporte ao LG segue a [API oficial](https://github.com/thinq-connect/pythinqconnect), mas até agora só foi testado com um servidor simulado.
 - No LG, mudanças feitas pelo controle remoto podem levar até 1 minuto para aparecer com o painel aberto. A LG limita a quantidade de consultas.
 - O app mostra só os modos, velocidades e funções que o modelo LG informa ter.
+- As chaves fixas no código são públicas, iguais para todo mundo: a do [SDK da LG](https://github.com/thinq-connect/pythinqconnect/blob/main/thinqconnect/const.py) e as duas do protocolo local do Gree. Nenhuma dá acesso à conta de alguém.
 - Projeto pessoal, sem ligação com a Gree ou a LG.
 
 ## Para desenvolver
