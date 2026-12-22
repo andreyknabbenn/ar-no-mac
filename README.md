@@ -1,3 +1,5 @@
+<img src="icone/icone.png" width="128" alt="Ícone do Ar no Mac">
+
 # Ar no Mac
 
 Controle o ar-condicionado **Gree** ou **LG** pela barra de menus do Mac.

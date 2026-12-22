@@ -6,7 +6,8 @@ cd "$(dirname "$0")"
 
 montar() { # caminho do app, executáveis...
   local app="$1"; shift
-  mkdir -p "$app/Contents/MacOS"
+  mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
+  cp icone/AppIcon.icns "$app/Contents/Resources/"
   lipo -create "$@" -output "$app/Contents/MacOS/ArGree"
   cat > "$app/Contents/Info.plist" <<'P'
 <?xml version="1.0" encoding="UTF-8"?>
@@ -15,9 +16,10 @@ montar() { # caminho do app, executáveis...
 <key>CFBundleName</key><string>Ar no Mac</string>
 <key>CFBundleIdentifier</key><string>com.andreyknabbenn.argree</string>
 <key>CFBundleExecutable</key><string>ArGree</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>1.1</string>
-<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>1.2</string>
+<key>CFBundleVersion</key><string>3</string>
 <key>CFBundleDevelopmentRegion</key><string>pt-BR</string>
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>LSUIElement</key><true/>
